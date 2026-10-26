@@ -1,6 +1,6 @@
 # Shared printer incident lab
 
-A small, deterministic triage exercise for a fictional multi-site organisation. It turns observations about reachability, shared queue state, stuck jobs and test pages into a suggested fault domain and next check. All cases are synthetic; this project does not access a printer or claim live Windows print-server experience.
+A small, deterministic triage exercise for a fictional multi-site organisation. It turns observations about reachability, shared queue state, stuck jobs and test pages into a suggested fault domain and next check. The sample cases are synthetic.
 
 ## Run
 
@@ -22,6 +22,3 @@ The four cases cover a site-wide unreachable device, a stuck shared queue, a cli
 5. Escalate with ticket ID, timestamps, affected locations, observed results, attempted steps and an owner. Communicate workaround and expected next update.
 6. Verify a representative print from the affected user and document resolution without retaining sensitive print jobs.
 
-## Portfolio evidence boundary
-
-The code and unit tests demonstrate reasoning and documentation, not a completed deployment. A later authorised Windows lab could add redacted screenshots and a post-change verification record.
