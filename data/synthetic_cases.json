@@ -1,0 +1,6 @@
+[
+  {"ticket_id":"LAB-101","affected_users":24,"printer_reachable":false,"queue_paused":null,"jobs_stuck":null,"test_page_prints":false},
+  {"ticket_id":"LAB-102","affected_users":6,"printer_reachable":true,"queue_paused":false,"jobs_stuck":true,"test_page_prints":false},
+  {"ticket_id":"LAB-103","affected_users":1,"printer_reachable":true,"queue_paused":false,"jobs_stuck":false,"test_page_prints":true},
+  {"ticket_id":"LAB-104","affected_users":3,"printer_reachable":null,"queue_paused":null,"jobs_stuck":null,"test_page_prints":null}
+]
